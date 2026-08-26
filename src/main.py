@@ -1,6 +1,8 @@
-from utils import square, is_even, celsius_to_fahrenheit
+from utils import square, is_even, celsius_to_fahrenheit, greet
 
 def main():
+    user_name = input("daudhish: ")
+    print(greet(user_name))
     user_input = input("Enter a number: ")
     number = float(user_input)
 
